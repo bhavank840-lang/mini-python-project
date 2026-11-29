@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Prediction Result</title></head>
+<body>
+  <h1>Crop Recommendation Result</h1>
+  {% if prediction %}
+    <p>Recommended crop: <strong>{{ prediction }}</strong></p>
+  {% elif error %}
+    <p role="alert">{{ error }}</p>
+  {% else %}
+    <p>No prediction is available.</p>
+  {% endif %}
+  <p><a href="/">Try again</a></p>
+</body>
+</html>
